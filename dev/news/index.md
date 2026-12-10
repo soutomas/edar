@@ -2,14 +2,20 @@
 
 ## edar (development version)
 
+### Minor improvements and fixes
+
 - [`summ_by()`](https://soutomas.github.io/edar/dev/reference/summ_by.md)
-  now defaults to `geo=TRUE`
+  now defaults to `geo=TRUE`.
+
+- [`tab2v()`](https://soutomas.github.io/edar/dev/reference/tab2v.md)
+  now includes argument `by="row"` for direction to calculate
+  percentages.
 
 ## edar 0.0.8
 
 CRAN release: 2026-11-14
 
-- `g*()` replaces the `geo_*()` family.
+### New features
 
 - New
   [`gtsrc()`](https://soutomas.github.io/edar/dev/reference/gtsrc.md)
@@ -18,6 +24,10 @@ CRAN release: 2026-11-14
 - New
   [`ftdoc()`](https://soutomas.github.io/edar/dev/reference/ftdoc.md)
   saves flextable with label of output path.
+
+### Minor improvements and fixes
+
+- `g*()` replaces the `geo_*()` family.
 
 ## edar 0.0.7
 

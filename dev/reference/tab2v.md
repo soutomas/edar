@@ -5,7 +5,7 @@ Wrapper function to produce summary tables for two variables.
 ## Usage
 
 ``` r
-tab2v(d, x, y)
+tab2v(d, x, y, by = "row")
 ```
 
 ## Arguments
@@ -17,6 +17,11 @@ tab2v(d, x, y)
 - x, y:
 
   `<var>` Variables to tabulate.
+
+- by:
+
+  `<chr>` One of "row", "col" or "all" for direction to calculate
+  percentages.
 
 ## Value
 

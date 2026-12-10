@@ -22,5 +22,5 @@ A label with time stamp.
 
 ``` r
 label_tz()
-#> [1] "Run: 2026-11-17 13:51:59 UTC"
+#> [1] "Run: 2026-12-10 17:40:58 UTC"
 ```
