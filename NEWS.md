@@ -1,14 +1,22 @@
 # edar (development version)
 
-* `summ_by()` now defaults to `geo=TRUE`
+## Minor improvements and fixes
+
+* `summ_by()` now defaults to `geo=TRUE`. 
+
+* `tab2v()` now includes argument `by="row"` for direction to calculate percentages. 
 
 # edar 0.0.8
 
-* `g*()` replaces the `geo_*()` family. 
+## New features 
 
 * New `gtsrc()` converts gtsummary object to flextable and add source label. 
 
 * New `ftdoc()` saves flextable with label of output path. 
+
+## Minor improvements and fixes
+
+* `g*()` replaces the `geo_*()` family. 
 
 # edar 0.0.7 
 

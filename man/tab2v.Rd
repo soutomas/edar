@@ -4,12 +4,14 @@
 \alias{tab2v}
 \title{Table wrapper for two variables}
 \usage{
-tab2v(d, x, y)
+tab2v(d, x, y, by = "row")
 }
 \arguments{
 \item{d}{\verb{<dfr>} A data frame.}
 
 \item{x, y}{\verb{<var>} Variables to tabulate.}
+
+\item{by}{\verb{<chr>}     One of "row", "col" or "all" for direction to calculate percentages.}
 }
 \value{
 A tabyl object.

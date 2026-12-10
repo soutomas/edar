@@ -459,6 +459,7 @@ summ_cat = function(d, var, ..., view=FALSE){
 #'
 #' @param d `<dfr>` A data frame.
 #' @param x,y `<var>` Variables to tabulate.
+#' @param by `<chr>` 	One of "row", "col" or "all" for direction to calculate percentages.
 #' @returns A tabyl object.
 #' @export
 #' @examples
@@ -467,11 +468,11 @@ summ_cat = function(d, var, ..., view=FALSE){
 #' mtcars |> tab2v(vs,am)
 #' mtcars |> tab2v(vs,am)
 #' mtcars |> tab2v(vs,gear)
-tab2v = function(d,x,y){
+tab2v = function(d,x,y,by="row"){
   out = d |>
     janitor::tabyl({{x}},{{y}}) |>
     janitor::adorn_totals(c("row","col")) |>
-    janitor::adorn_percentages() |>
+    janitor::adorn_percentages(by) |>
     janitor::adorn_pct_formatting() |>
     janitor::adorn_ns()
   return(out)
