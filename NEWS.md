@@ -2,9 +2,11 @@
 
 ## Minor improvements and fixes
 
-* `summ_by()` now defaults to `geo=TRUE`. 
+* `label_src()` now includes argument `fcode` to extract file code from the file name. 
 
 * `tab2v()` now includes argument `by="row"` for direction to calculate percentages. 
+
+* `summ_by()` now defaults to `geo=TRUE`. 
 
 # edar 0.0.8
 

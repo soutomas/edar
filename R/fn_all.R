@@ -287,14 +287,16 @@ kb = function(d, fnote=NULL, cap=NULL, sig=3, dig=NULL, src=0, omit=""){
 #' @param span `<int>` Number of lines: either 1 or 2.
 #' @param omit `<chr>` Text to omit from the label.
 #' @param tz `<lgl>` `FALSE` to exclude time stamp.
-#' @param fname `<lgl>` `TRUE` to return the file name only.
+#' @param fname `<lgl>` `TRUE` to return the base file name only.
+#' @param fcode `<num>` A vector c(x,y) to indicate the position of the file name to extract as file code.
 #' @returns A label showing the source file path with a time stamp.
 #' @export
 #' @examples
 #' label_src()
 #' label_src(tz=FALSE)
 #' label_src(fname=TRUE)
-label_src = function(span=1,omit="",tz=TRUE,fname=FALSE){
+#' label_src(fcode=c(1,8))
+label_src = function(span=1,omit="",tz=TRUE,fname=FALSE,fcode=c(NA,NA)){
   loc_src = getwd()
   if(interactive()) loc_src = rstudioapi::getActiveDocumentContext()$path |> dirname()
   fname_src = knitr::current_input() |> gsub(".rmarkdown",".qmd",x=_)
@@ -307,6 +309,7 @@ label_src = function(span=1,omit="",tz=TRUE,fname=FALSE){
   out = lab1
   if(span==2) out = lab2
   if(fname) out = fname_src
+  if(!any(is.na(fcode))) out = substr(fname_src,fcode[1],fcode[2])
   out = out |> gsub(omit,"",x=_)
   return(out)
 }

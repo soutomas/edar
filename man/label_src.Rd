@@ -4,7 +4,7 @@
 \alias{label_src}
 \title{Generate source file label}
 \usage{
-label_src(span = 1, omit = "", tz = TRUE, fname = FALSE)
+label_src(span = 1, omit = "", tz = TRUE, fname = FALSE, fcode = c(NA, NA))
 }
 \arguments{
 \item{span}{\verb{<int>} Number of lines: either 1 or 2.}
@@ -13,7 +13,9 @@ label_src(span = 1, omit = "", tz = TRUE, fname = FALSE)
 
 \item{tz}{\verb{<lgl>} \code{FALSE} to exclude time stamp.}
 
-\item{fname}{\verb{<lgl>} \code{TRUE} to return the file name only.}
+\item{fname}{\verb{<lgl>} \code{TRUE} to return the base file name only.}
+
+\item{fcode}{\verb{<num>} A vector c(x,y) to indicate the position of the file name to extract as file code.}
 }
 \value{
 A label showing the source file path with a time stamp.
@@ -29,4 +31,5 @@ It will return empty if run in the console directly.
 label_src()
 label_src(tz=FALSE)
 label_src(fname=TRUE)
+label_src(fcode=c(1,8))
 }
