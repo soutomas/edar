@@ -9,7 +9,7 @@ empty if run in the console directly.
 ## Usage
 
 ``` r
-label_src(span = 1, omit = "", tz = TRUE, fname = FALSE)
+label_src(span = 1, omit = "", tz = TRUE, fname = FALSE, fcode = c(NA, NA))
 ```
 
 ## Arguments
@@ -28,7 +28,12 @@ label_src(span = 1, omit = "", tz = TRUE, fname = FALSE)
 
 - fname:
 
-  `<lgl>` `TRUE` to return the file name only.
+  `<lgl>` `TRUE` to return the base file name only.
+
+- fcode:
+
+  `<num>` A vector c(x,y) to indicate the position of the file name to
+  extract as file code.
 
 ## Value
 
@@ -38,9 +43,11 @@ A label showing the source file path with a time stamp.
 
 ``` r
 label_src()
-#> [1] "Source:\nRun: 2026-12-10 17:40:58 UTC"
+#> [1] "Source:\nRun: 2026-12-15 08:52:06 UTC"
 label_src(tz=FALSE)
 #> [1] "Source:"
 label_src(fname=TRUE)
+#> character(0)
+label_src(fcode=c(1,8))
 #> character(0)
 ```
